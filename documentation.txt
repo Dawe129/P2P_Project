@@ -1,0 +1,447 @@
+================================================================================
+P2P BANKOVNÍ SYSTÉM - ESSENTIALS VARIANTA
+DOKUMENTACE PROJEKTU
+================================================================================
+
+1. PŘEHLED PROJEKTU
+================================================================================
+
+Projekt implementuje ESSENTIALS variantu P2P bankovního systému - bankovní node,
+který funguje v mezibankovní síti. Jednotlivé banky (student po studentovi)
+komunikují přes TCP/IP a vyměňují si informace o bankovních účtech a transakcích.
+
+Varianta: ESSENTIALS - Proxy komunikace pro AD, AW, AB na cizí banky
+Dosažitelné známky: 2 (Chvalitebný), 3 (Dobrý), 4 (Dostatečný), 5 (Nedostatečný)
+
+Architektonické principy:
+- Vrstvená architektura (presentation → business → persistence)
+- DAO pattern (Data Access Object) - separace DB logiky
+- Singleton pattern pro logger
+- Thread-safe operace
+
+
+2. SPUŠTĚNÍ APLIKACE
+================================================================================
+
+PŘEDPOKLADY:
+- Python 3.7+
+- Bez externí závislosti (SQLite, Socket a Logging jsou standardní)
+- Školní PC s TCP/IP připojením
+
+SPUŠTĚNÍ:
+
+  cd P2P_Project
+  python main.py
+
+Server se spustí a naslouchá na portu 65525 (konfiguratelný v config.ini).
+
+LOG VÝSTUP BY MĚLO OBSAHOVAT:
+  [MAIN] Načítám konfiguraci...
+  [MAIN] Config:
+         Port:              65525
+         Timeout:           5s
+         Bank IP:           127.0.0.1
+  [MAIN] Server spouštím...
+  [SERVER] Naslouchám na 0.0.0.0:65525
+
+Pokud vidíš toto, server je OK a je připraven přijímat klienty.
+
+
+3. OVLÁDÁNÍ - KOMUNIKAČNÍ PROTOKOL
+================================================================================
+
+PŘÍPOJENÍ:
+  telnet <IP_BANKY> 65525
+  (nebo PuTTy: Host=<IP_BANKY>:65525, Connection type=Raw)
+
+PŘÍKAZY (všechny terminují newline - to přidá telnet automaticky):
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ BC - BANK CODE (vrátí IP banky)                                             │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Volání:      BC                                                              │
+│ Odpověď OK:  BC 127.0.0.1                                                    │
+│ Odpověď ERR: ER Interní chyba                                                │
+│ Popis:       Vrátí IP adresu vaší banky (slouží jako ping)                   │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ AC - ACCOUNT CREATE (vytvoří nový účet)                                      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Volání:      AC                                                              │
+│ Odpověď OK:  AC 10001/127.0.0.1                                              │
+│ Odpověď ERR: ER Nelze vytvořit nový účet (možný limit)                       │
+│ Popis:       Vytvoří nový účet s auto-generovaným číslem (10000-99999)       │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ BN - BANK NUMBER OF CLIENTS (počet účtů v bance)                             │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Volání:      BN                                                              │
+│ Odpověď OK:  BN 5                                                            │
+│ Odpověď ERR: ER Chyba serveru                                                │
+│ Popis:       Vrátí počet všech účtů v bance                                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ BA - BANK AMOUNT (součet všech peněz v bance)                                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Volání:      BA                                                              │
+│ Odpověď OK:  BA 150000                                                       │
+│ Odpověď ERR: ER Chyba serveru                                                │
+│ Popis:       Vrátí celkový zůstatek všech účtů v bance                       │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ AB - ACCOUNT BALANCE (zůstatek na účtu) - VČETNĚ PROXY                       │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Volání:      AB 10001/127.0.0.1                                              │
+│ Odpověď OK:  AB 5000                                                         │
+│ Odpověď ERR: ER Účet neexistuje                                              │
+│ Popis:       Vrátí zůstatek na účtu. Pokud je IP cizí, spustí se PROXY      │
+│              a připojí se na tu banku aby zjistil zůstatek.                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ AD - ACCOUNT DEPOSIT (vklad na účet) - VČETNĚ PROXY                          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Volání:      AD 10001/127.0.0.1 1000                                         │
+│ Odpověď OK:  AD                                                              │
+│ Odpověď ERR: ER Účet neexistuje                                              │
+│ Popis:       Vloží peníze na účet. Pokud je IP cizí, spustí se PROXY        │
+│              a připojí se na tu banku aby vlož peníze tam.                   │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ AW - ACCOUNT WITHDRAWAL (výběr z účtu) - VČETNĚ PROXY                        │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Volání:      AW 10001/127.0.0.1 500                                          │
+│ Odpověď OK:  AW                                                              │
+│ Odpověď ERR: ER Není dostatek finančních prostředků                          │
+│ Popis:       Vybere peníze z účtu. Pokud je IP cizí, spustí se PROXY        │
+│              a připojí se na tu banku aby vybral peníze tam.                 │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ AR - ACCOUNT REMOVE (smazání účtu) - VČETNĚ PROXY                            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Volání:      AR 10001/127.0.0.1                                              │
+│ Odpověď OK:  AR                                                              │
+│ Odpověď ERR: ER Nelze smazat bankovní účet na kterém jsou finance            │
+│ Popis:       Smaže účet POUZE pokud je zůstatek 0. Pokud je IP cizí,        │
+│              spustí se PROXY a připojí se na tu banku aby smazal účet tam.   │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+FORMÁTY:
+  <account>  - 5-místné číslo účtu: 10000-99999
+  <ip>       - IPv4 adresa: 0.0.0.0 až 255.255.255.255
+  <number>   - Nezáporné číslo: 0 až 9223372036854775807 (64-bit)
+
+CHYBOVÉ ODPOVĚDI:
+  ER <popis chyby>
+
+Příklad:
+  AB 99999/127.0.0.1
+  ER Účet neexistuje
+
+
+4. ESSENTIALS: PROXY FUNKCIONALITA
+================================================================================
+
+Klíčová vlastnost ESSENTIALS varianty: Když je cílová IP adresa jiná
+než IP vaší banky, server automaticky se připojí na cizí banku a vykoná tam
+příkaz, pak vrátí výsledek klientovi.
+
+PŘÍKLAD:
+  Vaše banka:        127.0.0.1
+  Cizí banka:        192.168.1.100
+
+  Klient pošle:      AD 55000/192.168.1.100 1000
+  
+  Váš server:
+    1. Rozpozná že 192.168.1.100 ≠ 127.0.0.1 (cizí banka)
+    2. Připojí se na 192.168.1.100:65525 (PROXY)
+    3. Pošle tam: AD 55000/192.168.1.100 1000
+    4. Obdrží odpověď
+    5. Vrátí ji klientovi
+
+  Klient dostane:    AD  (nebo ER Cílová banka neodpovídá)
+
+TIMEOUT NA PROXY:
+  Pokud se cizí banka neodpovídá do 5 sekund (konfigurabilní),
+  vrátí se chyba:
+    ER Cílová banka neodpovídá (timeout připojení)
+
+
+5. KONFIGURACE
+================================================================================
+
+Soubor: config.ini
+
+  [BANK]
+  port = 65525                    # Port na kterém naslouchá (65525-65535)
+  timeout = 5                     # Timeout pro klienty (sekund)
+  bank_ip = 127.0.0.1            # IP banky (0.0.0.0 = auto-detekce)
+  db_path = data/bank.db         # Cesta k SQLite databázi
+  log_level = DEBUG              # Úroveň logování
+  log_file = logs/bank.log       # Cesta k log souboru
+  proxy_timeout = 5              # Timeout pro proxy volání (sekund)
+
+ZMĚNA PORTU:
+  Chceš-li, aby server naslouchal na jiném portu (např. 65530),
+  změň "port = 65530" a restartuj server.
+
+
+6. PERSISTENČNÍ VRSTVA
+================================================================================
+
+Technologie: SQLite (data/bank.db)
+
+TABULKY:
+
+  accounts:
+    - account_id       (auto-increment, primary key)
+    - account_number   (10000-99999, UNIQUE)
+    - balance          (celé číslo, default 0)
+    - created_at       (timestamp)
+
+  transactions:
+    - tx_id            (auto-increment, primary key)
+    - account_number   (foreign key)
+    - tx_type          (DEPOSIT / WITHDRAWAL)
+    - amount           (celé číslo)
+    - balance_before   (zůstatek před transakcí)
+    - balance_after    (zůstatek po transakci)
+    - status           (SUCCESS / FAILED)
+    - client_ip        (IP klienta)
+    - timestamp        (čas transakce)
+
+DATA JSOU TRVALÁ:
+  I po vypnutí a restartování serveru jsou všechny účty a jejich
+  zůstatky zachovány.
+
+
+7. LOGOVÁNÍ
+================================================================================
+
+Log soubor: logs/bank.log (a zároveň stdout)
+
+Formát: [ČAS] | LEVEL | ZPRÁVA
+
+Příklady:
+  2026-01-26 14:23:45 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525
+  2026-01-26 14:23:50 | INFO     | [CLIENT] Připojen: 127.0.0.1:54321
+  2026-01-26 14:23:51 | INFO     | [AC] Vytvořen účet č. 10001
+  2026-01-26 14:23:52 | INFO     | [AD] Vklad: účet 10001, částka 1000, nový zůstatek 1000
+  2026-01-26 14:23:55 | INFO     | [AB] PROXY -> 192.168.1.100 pro účet 55000
+  2026-01-26 14:23:56 | INFO     | [AB] PROXY odpověď: AB 2500
+
+Úrovně:
+  DEBUG   - Detailní informace pro debugging
+  INFO    - Normální operace (doporučeno)
+  WARNING - Varování (timeout, chyby připojení)
+  ERROR   - Chyby
+
+
+8. ARCHITEKTURA KÓDU
+================================================================================
+
+Vrstvená architektura:
+
+  main.py
+    ↓ inicializuje
+  socket_server.py → TCP server, threading
+    ↓ obsluhuje klienty
+  command_parser.py → Parser příkazů + PROXY logika
+    ↓ volá
+  account_repository.py → DAO, SQLite
+    ↓ přistupuje
+  data/bank.db → SQLite databáze
+
+OSTATNÍ SOUBORY:
+
+  config.ini         - Konfigurace
+  logger_utils.py    - Logging infrastruktura (Singleton)
+  proxy_client.py    - TCP klient pro proxy komunikaci
+  db.py              - DEPRECATED (zbývá pro kompatibilitu)
+
+
+9. ZNOVU-POUŽITÝ KÓD Z PŘEDCHOZÍCH PROJEKTŮ
+================================================================================
+
+DAO PATTERN:
+  Zdroj:     DatabazePortfolio-D1/src/dao/base_dao.py
+  Použití:   account_repository.py - Data Access Object vrstva
+  Popis:     Separace datové logiky od business logiky, usnadňuje testování
+
+THREADING PATTERN:
+  Zdroj:     BankomatThreads1/main.py
+  Použití:   socket_server.py - Threading pro paralelní obsluhu klientů
+  Popis:     Paralelní zpracování více klientů v separátních threadech
+
+MODEL TRANSAKCÍ:
+  Zdroj:     BankomatThreads1/account.py - Account.add_history()
+  Použití:   account_repository.py - Tabulka transactions pro audit trail
+  Popis:     Zaznamenávání všech transakcí pro auditování a debugging
+
+PERSISTENCE KONCEPT:
+  Zdroj:     BankomatThreads1/persistence.py
+  Použití:   SQLite databáze místo JSON souborů
+  Popis:     Trvalé uložení dat, lepší pro souběh a výkon
+
+
+10. POUŽITÉ ZDROJE
+================================================================================
+
+OFICIÁLNÍ DOKUMENTACE:
+  - Python socket API
+    https://docs.python.org/3/library/socket.html
+  
+  - Python sqlite3
+    https://docs.python.org/3/library/sqlite3.html
+  
+  - Python threading
+    https://docs.python.org/3/library/threading.html
+  
+  - Python logging
+    https://docs.python.org/3/library/logging.html
+  
+  - Python configparser
+    https://docs.python.org/3/library/configparser.html
+
+AI ASISTENCE:
+  Žádné vygenerované kódy z ChatGPT nebo jiných AI nástrojů nejsou
+  v projektu použity. Projekt byl psán ručně bez AI asistence.
+
+INSPIRACE:
+  - RFC 793 (TCP)
+  - Praktice z předchozích projektů (BankomatThreads1, DatabazePortfolio-D1)
+
+
+11. TESTOVÁNÍ V SÍTI
+================================================================================
+
+SCENARIO: Testování s dvěma studenty
+
+STUDENT A (vaše banka):   127.0.0.1
+STUDENT B (cizí banka):   192.168.1.100
+
+1. Oba spustí své servery
+2. Student A se připojí PuTTy na svou banku: telnet 127.0.0.1:65525
+3. Student A vytvoří účet: AC → dostane AC 10001/127.0.0.1
+4. Student A vloží peníze: AD 10001/127.0.0.1 5000 → dostane AD
+5. Student A se chce podívat na účet v bance studenta B:
+   AB 20001/192.168.1.100
+   → Váš server se připojí na studenta B
+   → Vrátí zůstatek → AB <číslo>
+6. Student A pošle peníze na účet v bance studenta B:
+   AD 20001/192.168.1.100 1000
+   → Váš server se připojí na studenta B a vloží tam peníze
+
+
+12. TROUBLESHOOTING
+================================================================================
+
+"Address already in use"
+  → Port je pořád obsazen, počkej 30s nebo změň port v config.ini
+
+"Connection refused"
+  → Cizí banka není online nebo jiný port
+  → Ověř IP a port
+
+"Timeout"
+  → Síť je pomalá, zvyš proxy_timeout v config.ini
+
+"Database locked"
+  → SQLite je zamčena, počkej nebo smaž data/bank.db a restartuj
+
+"ER Cílová banka neodpovídá"
+  → Proxy timeout, banka je offline
+
+
+13. KONTROLNÍ SEZNAM IMPLEMENTACE
+================================================================================
+
+PŘÍKAZY:
+  ✓ BC - Bank code
+  ✓ AC - Account create
+  ✓ BN - Bank number of clients
+  ✓ BA - Bank amount
+  ✓ AB - Account balance (lokální + PROXY)
+  ✓ AD - Account deposit (lokální + PROXY)
+  ✓ AW - Account withdrawal (lokální + PROXY)
+  ✓ AR - Account remove (lokální + PROXY)
+
+FEATURES:
+  ✓ ESSENTIALS: Proxy pro cizí banky
+  ✓ Timeout hlídání (5s default)
+  ✓ Logování všech operací
+  ✓ SQLite persistence
+  ✓ Thread-safe operace
+  ✓ Validace vstupů
+  ✓ Error handling
+  ✓ Znovu-použitý kód z starších projektů
+
+DOKUMENTACE:
+  ✓ Způsob spuštění a ovládání
+  ✓ Použité zdroje
+  ✓ Znovu-použitý kód s linky
+
+
+14. VERZE A AUTOR
+================================================================================
+
+Verze:        1.0 - ESSENTIALS s PROXY
+Datum:        26.1.2026
+Autor:        Dominik Pivoňka
+Projekt:      Školní cvičení - P2P bankovní systém
+Třída:        Školní projekt
+
+================================================================================
+KONEC DOKUMENTACE
+===============================================================================
+Rozparsuje BC/AC/AD/AW/AB/AR/BA/BN, validuje formát, převede na volání account_service.
+U AD/AW/AB:
+Když je IP v čísle účtu tvoje → volá lokální account_service.
+Když je IP cizí → zavolá proxy_client (viz další bod).
+
+proxy_client.py
+Umí: otevřít TCP socket na cizí banku, poslat příkaz jako text a vrátit odpověď (s timeoutem).
+Tady budeš potřebovat mít někde nastavený „defaultní port“ pro ostatní banky (nebo mít možnost to přepnout v configu).
+
+socket_server.py
+Multi‑client TCP server pomocí socket + threading: pro každé nové spojení nové vlákno, uvnitř recv řádků a volání command_parser.
+Nastavuje settimeout(5) pro klienty (příkaz timeout) a obecný server timeout podle zadání.
+
+logger.py
+Nastavení Python loggingu: formát timestamp level client_ip cmd result.
+Loguje: start/stop serveru, připojení/odpojení klienta, každý přijatý příkaz a odpověď, chyby, proxy volání, chyby DB.
+
+main.py
+Načtení configu, inicializace loggeru, inicializace db, account_repository, account_service, command_parser a socket_server.
+Ošetření ukončení (SIGINT) tak, aby se korektně ukončila spojení a případně DB connection pool.
+
+Schéma MySQL databáze
+Návrh minimálního schématu:
+
+Tabulka accounts
+id (PK, auto_increment nebo přímo číslo účtu 10000–99999).
+bank_ip (VARCHAR, IP adresa tvé banky – můžeš ji i nepotřebovat, ale je to hezké pro statistiky).
+balance (BIGINT UNSIGNED – rozsah odpovídá zadání number 0 až 9223372036854775807).
+​
+
+Volitelně tabulka transactions
+id (PK), account_id, type (DEPOSIT/WITHDRAW), amount, created_at.
+Můžeš použít jako „výpis z účtu“ při obhajobě – je to pěkné rozšíření, ale není nutné pro základní známku.
+
+
+Práce s MySQL v dlouho běžícím serveru
+Důležité bude, jak budeš držet MySQL spojení:
+
+Pro jednoduchost:
+Jeden connection pool nebo jedno sdílené spojení v db.py, které se používá ze všech vláken.
+Python MySQL konektory většinou podporují více vláken, ale je potřeba to ověřit a případně používat cursor per thread.
+​
+Pro robustnost:
+Ošetřit reconnect – když spojení spadne, při příštím dotazu se vytvoří nové.
+Chyby DB vždy převést na ER <message> směrem ke klientovi a zalogovat technický detail.

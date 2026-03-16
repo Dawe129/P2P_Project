@@ -1,0 +1,904 @@
+2026-01-26 18:46:19 | INFO     | ============================================================
+2026-01-26 18:46:19 | INFO     | BANKOVNï¿½ SYSTï¿½M SPUï¿½Tï¿½N
+2026-01-26 18:46:19 | INFO     | ============================================================
+2026-01-26 18:46:19 | DEBUG    | [DB] Schï¿½ma inicializovï¿½no: data/bank.db
+2026-01-26 18:46:19 | INFO     | [SERVER] Naslouchï¿½m na 0.0.0.0:65525 (timeout: 5s)
+2026-01-26 18:48:35 | INFO     | [CLIENT] Pï¿½ipojen: 127.0.0.1:59081
+2026-01-26 18:48:35 | DEBUG    | [CMD] 127.0.0.1 -> SSH-2.0-PuTTY_Release_0.81
+2026-01-26 18:48:35 | DEBUG    | [PARSE] Client=127.0.0.1, Cmd=SSH-2.0-PUTTY_RELEASE_0.81, Parts=1
+2026-01-26 18:48:35 | DEBUG    | [CMD] 127.0.0.1 <- ER Neznï¿½mï¿½ pï¿½ï¿½kaz: SSH-2.0-PUTTY_RELEASE_0.81
+2026-01-26 18:48:40 | WARNING  | [CLIENT] Timeout: 127.0.0.1
+2026-01-26 18:48:40 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 18:48:59 | INFO     | [CLIENT] Pï¿½ipojen: 127.0.0.1:65311
+2026-01-26 18:49:03 | DEBUG    | [CMD] 127.0.0.1 -> bc
+2026-01-26 18:49:03 | DEBUG    | [PARSE] Client=127.0.0.1, Cmd=BC, Parts=1
+2026-01-26 18:49:03 | DEBUG    | [CMD] 127.0.0.1 <- BC 192.168.68.104
+2026-01-26 18:49:04 | DEBUG    | [CMD] 127.0.0.1 -> ac
+2026-01-26 18:49:04 | DEBUG    | [PARSE] Client=127.0.0.1, Cmd=AC, Parts=1
+2026-01-26 18:49:04 | INFO     | [AC] Vytvoï¿½en ï¿½ï¿½et ï¿½. 10000
+2026-01-26 18:49:04 | INFO     | [AC] Vytvoï¿½en ï¿½ï¿½et 10000 pro 127.0.0.1
+2026-01-26 18:49:04 | DEBUG    | [CMD] 127.0.0.1 <- AC 10000/192.168.68.104
+2026-01-26 18:49:05 | DEBUG    | [CMD] 127.0.0.1 -> ad
+2026-01-26 18:49:05 | DEBUG    | [PARSE] Client=127.0.0.1, Cmd=AD, Parts=1
+2026-01-26 18:49:05 | DEBUG    | [CMD] 127.0.0.1 <- ER AD - ï¿½patnï¿½ poï¿½et parametrï¿½
+2026-01-26 18:49:07 | DEBUG    | [CMD] 127.0.0.1 -> aw
+2026-01-26 18:49:07 | DEBUG    | [PARSE] Client=127.0.0.1, Cmd=AW, Parts=1
+2026-01-26 18:49:07 | DEBUG    | [CMD] 127.0.0.1 <- ER AW - ï¿½patnï¿½ poï¿½et parametrï¿½
+2026-01-26 18:49:12 | WARNING  | [CLIENT] Timeout: 127.0.0.1
+2026-01-26 18:49:12 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:13:01 | INFO     | ============================================================
+2026-01-26 23:13:01 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-01-26 23:13:01 | INFO     | ============================================================
+2026-01-26 23:13:01 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-01-26 23:13:01 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525 | client-timeout=5s | workers=8
+2026-01-26 23:13:01 | INFO     | [POOL] Spuštìno workerù: 8
+2026-01-26 23:15:02 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:59032
+2026-01-26 23:15:07 | WARNING  | [CLIENT] Timeout: 127.0.0.1
+2026-01-26 23:15:07 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:15:24 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:58505
+2026-01-26 23:15:29 | INFO     | [AC] Vytvoøen úèet è. 10001
+2026-01-26 23:15:29 | INFO     | [AC] Vytvoøen úèet 10001 pro 127.0.0.1
+2026-01-26 23:15:34 | INFO     | [BN] Poèet klientù: 2
+2026-01-26 23:15:38 | INFO     | [BA] Celková suma v bance: 0
+2026-01-26 23:15:43 | WARNING  | [CLIENT] Timeout: 127.0.0.1
+2026-01-26 23:15:43 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:16:36 | INFO     | ============================================================
+2026-01-26 23:16:36 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-01-26 23:16:36 | INFO     | ============================================================
+2026-01-26 23:16:36 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-01-26 23:16:36 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525 | client-timeout=5s | workers=8
+2026-01-26 23:16:36 | INFO     | [POOL] Spuštìno workerù: 8
+2026-01-26 23:16:56 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54654
+2026-01-26 23:17:03 | INFO     | [AC] Vytvoøen úèet è. 10002
+2026-01-26 23:17:03 | INFO     | [AC] Vytvoøen úèet 10002 pro 127.0.0.1
+2026-01-26 23:17:05 | INFO     | [BN] Poèet klientù: 3
+2026-01-26 23:17:07 | INFO     | [BA] Celková suma v bance: 0
+2026-01-26 23:17:12 | WARNING  | [CLIENT] Timeout: 127.0.0.1
+2026-01-26 23:17:12 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:18:13 | INFO     | ============================================================
+2026-01-26 23:18:13 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-01-26 23:18:13 | INFO     | ============================================================
+2026-01-26 23:18:13 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-01-26 23:18:13 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525 | client-timeout=5s | workers=8
+2026-01-26 23:18:13 | INFO     | [POOL] Spuštìno workerù: 8
+2026-01-26 23:18:25 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57543
+2026-01-26 23:18:30 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:18:31 | INFO     | [AC] Vytvoøen úèet è. 10003
+2026-01-26 23:18:31 | INFO     | [AC] Vytvoøen úèet 10003 pro 127.0.0.1
+2026-01-26 23:18:33 | INFO     | [BN] Poèet klientù: 4
+2026-01-26 23:18:35 | INFO     | [BA] Celková suma v bance: 0
+2026-01-26 23:18:40 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:18:45 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:18:50 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:18:55 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:01 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57691
+2026-01-26 23:19:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57693
+2026-01-26 23:19:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57694
+2026-01-26 23:19:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57695
+2026-01-26 23:19:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57696
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57697
+2026-01-26 23:19:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57698
+2026-01-26 23:19:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57699
+2026-01-26 23:19:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57703
+2026-01-26 23:19:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57704
+2026-01-26 23:19:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:19:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57705
+2026-01-26 23:19:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57706
+2026-01-26 23:19:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57707
+2026-01-26 23:19:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57708
+2026-01-26 23:19:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:13 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:19:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57709
+2026-01-26 23:19:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57713
+2026-01-26 23:19:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57714
+2026-01-26 23:19:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:19:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57715
+2026-01-26 23:19:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57716
+2026-01-26 23:19:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57717
+2026-01-26 23:19:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57718
+2026-01-26 23:19:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:15 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:15 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:15 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:19:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:18 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57719
+2026-01-26 23:19:18 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57727
+2026-01-26 23:19:18 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:18 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:18 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57732
+2026-01-26 23:19:18 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:18 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57731
+2026-01-26 23:19:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:18 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57733
+2026-01-26 23:19:18 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:18 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:18 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57734
+2026-01-26 23:19:18 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:18 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57735
+2026-01-26 23:19:18 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:18 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:20 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:23 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:23 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:23 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:23 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:23 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:23 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:23 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:23 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:23 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:23 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57736
+2026-01-26 23:19:23 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57737
+2026-01-26 23:19:23 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:23 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:23 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57745
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:23 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:23 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:23 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:23 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:23 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:23 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:23 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:23 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:23 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:23 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:23 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:23 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:23 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57746
+2026-01-26 23:19:23 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:23 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57747
+2026-01-26 23:19:23 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:23 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:23 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57748
+2026-01-26 23:19:23 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57749
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:23 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:23 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:23 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:25 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:28 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:28 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:28 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:28 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:28 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:28 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:28 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:28 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:28 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57750
+2026-01-26 23:19:28 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:28 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57751
+2026-01-26 23:19:28 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:28 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:28 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57754
+2026-01-26 23:19:28 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:28 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:28 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:28 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:28 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:28 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:28 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:28 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:19:28 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:28 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:28 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:28 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:28 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57753
+2026-01-26 23:19:28 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57755
+2026-01-26 23:19:28 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:28 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:28 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:28 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57756
+2026-01-26 23:19:28 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57757
+2026-01-26 23:19:28 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:28 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:28 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:30 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:33 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:33 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:33 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:33 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:33 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:33 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:33 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:33 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:33 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57758
+2026-01-26 23:19:33 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:33 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57759
+2026-01-26 23:19:33 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:33 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:33 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57762
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:33 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:33 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:33 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:33 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:33 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:33 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:19:33 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:19:33 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:33 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:33 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:33 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:33 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:33 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57763
+2026-01-26 23:19:33 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:33 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57764
+2026-01-26 23:19:33 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:33 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:33 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57766
+2026-01-26 23:19:33 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57765
+2026-01-26 23:19:33 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:33 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:33 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:35 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:38 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:38 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:38 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:38 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:38 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:38 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:38 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:38 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:38 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:38 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57767
+2026-01-26 23:19:38 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57768
+2026-01-26 23:19:38 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:38 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:38 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57774
+2026-01-26 23:19:38 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:38 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:38 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:38 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:38 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:38 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:38 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:38 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:19:38 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:38 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:38 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:38 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:38 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57775
+2026-01-26 23:19:38 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:38 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57776
+2026-01-26 23:19:38 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:38 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:38 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57777
+2026-01-26 23:19:38 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57778
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:38 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:38 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:38 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:40 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:43 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:43 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:43 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:43 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:43 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:19:43 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:43 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:43 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:43 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:43 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57779
+2026-01-26 23:19:43 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57780
+2026-01-26 23:19:43 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:43 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:43 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57783
+2026-01-26 23:19:43 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:43 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:43 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:43 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:43 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:43 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:43 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:43 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:43 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:43 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:43 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:43 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:43 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:43 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57782
+2026-01-26 23:19:43 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57784
+2026-01-26 23:19:43 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:43 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:43 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57785
+2026-01-26 23:19:43 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57786
+2026-01-26 23:19:43 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:43 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:43 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:45 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:48 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:48 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:48 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:48 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:48 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:48 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:48 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:48 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:48 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57787
+2026-01-26 23:19:48 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:48 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57788
+2026-01-26 23:19:48 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:48 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:48 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57791
+2026-01-26 23:19:48 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:48 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:48 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:48 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:48 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:48 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:48 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:48 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:48 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:48 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:48 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:48 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:48 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:48 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57792
+2026-01-26 23:19:48 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57793
+2026-01-26 23:19:48 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:48 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:48 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57795
+2026-01-26 23:19:48 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57794
+2026-01-26 23:19:48 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:48 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:48 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:50 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:53 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:53 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:53 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:53 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:53 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:53 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:53 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:53 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:53 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57796
+2026-01-26 23:19:53 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:53 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57797
+2026-01-26 23:19:53 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:53 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:53 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57804
+2026-01-26 23:19:53 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:53 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:53 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:53 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:53 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:53 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:53 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:53 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:53 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:53 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:53 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:53 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:53 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57803
+2026-01-26 23:19:53 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:53 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57805
+2026-01-26 23:19:53 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:53 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:53 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57806
+2026-01-26 23:19:53 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57807
+2026-01-26 23:19:53 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:53 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:53 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:55 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:19:58 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:58 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:58 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:58 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:58 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:58 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:58 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:58 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:58 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:58 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57808
+2026-01-26 23:19:58 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:57809
+2026-01-26 23:19:58 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:58 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:58 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:59591
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:58 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:58 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:58 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:58 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:58 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:19:58 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:58 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:58 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:58 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:58 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:58 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:19:58 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:58 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:59590
+2026-01-26 23:19:58 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:59592
+2026-01-26 23:19:58 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:19:58 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:58 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:58 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:59593
+2026-01-26 23:19:58 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:59594
+2026-01-26 23:19:58 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:19:58 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:19:58 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:00 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:20:03 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:03 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:03 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:03 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:03 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:03 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:03 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:03 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:03 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:59595
+2026-01-26 23:20:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:59596
+2026-01-26 23:20:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:03 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54683
+2026-01-26 23:20:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:03 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:03 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:03 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:03 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:03 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:03 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:03 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:20:03 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:03 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:03 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:03 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54684
+2026-01-26 23:20:03 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54685
+2026-01-26 23:20:03 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54686
+2026-01-26 23:20:03 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54687
+2026-01-26 23:20:03 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:03 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:03 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:20:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54688
+2026-01-26 23:20:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54689
+2026-01-26 23:20:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:08 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54696
+2026-01-26 23:20:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54697
+2026-01-26 23:20:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54698
+2026-01-26 23:20:08 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:08 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:08 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:08 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54699
+2026-01-26 23:20:08 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54700
+2026-01-26 23:20:08 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:08 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:08 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:09 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:20:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54701
+2026-01-26 23:20:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54702
+2026-01-26 23:20:13 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54706
+2026-01-26 23:20:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:13 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:13 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:13 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54705
+2026-01-26 23:20:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54707
+2026-01-26 23:20:13 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54708
+2026-01-26 23:20:13 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54709
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:13 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:13 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:13 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:14 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:20:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:18 | ERROR    | [CLIENT] Chyba v client_handler 127.0.0.1: [WinError 10053] Software v hostitelském poèítaèi ukonèil vytvoøené pøipojení
+2026-01-26 23:20:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:18 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54710
+2026-01-26 23:20:18 | INFO     | [CLIENT] Pøipojen: 127.0.0.1:54711
+2026-01-26 23:20:18 | INFO     | [AB] PROXY -> 127.0.0.1 pro úèet 10001
+2026-01-26 23:20:18 | INFO     | [AD] PROXY -> 127.0.0.1 vklad 1000 na úèet 10001
+2026-01-26 23:20:18 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:18 | DEBUG    | [PROXY] Pøipojuji se na 127.0.0.1:65525
+2026-01-26 23:20:18 | DEBUG    | [PROXY] Odesílám: AB 10001/127.0.0.1
+2026-01-26 23:20:18 | DEBUG    | [PROXY] Odesílám: AD 10001/127.0.0.1 1000
+2026-01-26 23:20:18 | ERROR    | [PROXY] Neoèekávaná chyba: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:20:18 | DEBUG    | [PROXY] Obdrženo: ER Neoèekávaná chyba: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:20:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:18 | DEBUG    | [PROXY] Obdrženo: ER Neoèekávaná chyba: [WinError 10054] Stávající pøipojení bylo vynucenì ukonèeno vzdáleným hostitelem
+2026-01-26 23:20:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:18 | WARNING  | [PROXY] Timeout pøi èekání na odpovìï od 127.0.0.1
+2026-01-26 23:20:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:18 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:19 | DEBUG    | [CLIENT] Timeout pøi èekání na data: 127.0.0.1
+2026-01-26 23:20:19 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:20:21 | INFO     | [POOL] Workeøi ukonèeni
+2026-01-26 23:20:21 | INFO     | [SERVER] Vypnut
+2026-01-26 23:23:45 | INFO     | ============================================================
+2026-01-26 23:23:45 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-01-26 23:23:45 | INFO     | ============================================================
+2026-01-26 23:23:45 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-01-26 23:23:45 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525 | timeout=5s | workers=4 (multiprocessing)
+2026-01-26 23:24:45 | INFO     | ============================================================
+2026-01-26 23:24:45 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-01-26 23:24:45 | INFO     | ============================================================
+2026-01-26 23:24:45 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-01-26 23:24:45 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525 | timeout=5s | workers=4 (multiprocessing)
+2026-01-26 23:26:14 | INFO     | ============================================================
+2026-01-26 23:26:14 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-01-26 23:26:14 | INFO     | ============================================================
+2026-01-26 23:26:14 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-01-26 23:26:14 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525 | timeout=5s | workers=4 (multiprocessing)
+2026-01-26 23:32:32 | INFO     | ============================================================
+2026-01-26 23:32:32 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-01-26 23:32:32 | INFO     | ============================================================
+2026-01-26 23:32:32 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-01-26 23:32:32 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525
+2026-01-26 23:32:59 | INFO     | [CLIENT] Pøipojen: 127.0.0.1
+2026-01-26 23:33:02 | INFO     | [AC] Vytvoøen úèet è. 10004
+2026-01-26 23:33:02 | INFO     | [AC] Vytvoøen úèet 10004 pro 127.0.0.1
+2026-01-26 23:33:10 | INFO     | [BA] Celková suma v bance: 0
+2026-01-26 23:33:12 | INFO     | [BN] Poèet klientù: 5
+2026-01-26 23:33:23 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:34:38 | INFO     | ============================================================
+2026-01-26 23:34:38 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-01-26 23:34:38 | INFO     | ============================================================
+2026-01-26 23:34:38 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-01-26 23:34:38 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525
+2026-01-26 23:35:26 | INFO     | [CLIENT] Pøipojen: 127.0.0.1
+2026-01-26 23:35:32 | INFO     | [AC] Vytvoøen úèet è. 10005
+2026-01-26 23:35:32 | INFO     | [AC] Vytvoøen úèet 10005 pro 127.0.0.1
+2026-01-26 23:35:37 | INFO     | [BN] Poèet klientù: 6
+2026-01-26 23:35:40 | INFO     | [BA] Celková suma v bance: 0
+2026-01-26 23:35:45 | INFO     | [AD] Vklad: úèet 10001, èástka 1000, nový zùstatek 1000
+2026-01-26 23:35:45 | INFO     | [AD] Vklad 1000 na úèet 10001
+2026-01-26 23:35:50 | INFO     | [AB] Zùstatek úètu 10001: 1000
+2026-01-26 23:35:54 | INFO     | [AW] Výbìr: úèet 10001, èástka 500, nový zùstatek 500
+2026-01-26 23:35:54 | INFO     | [AW] Výbìr 500 z úètu 10001
+2026-01-26 23:35:58 | INFO     | [AB] Zùstatek úètu 10001: 500
+2026-01-26 23:36:01 | INFO     | [BA] Celková suma v bance: 500
+2026-01-26 23:36:59 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-01-26 23:39:10 | INFO     | ============================================================
+2026-01-26 23:39:10 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-01-26 23:39:10 | INFO     | ============================================================
+2026-01-26 23:39:10 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-01-26 23:39:10 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525
+2026-01-26 23:39:22 | INFO     | [CLIENT] Pøipojen: 127.0.0.1
+2026-01-26 23:39:30 | INFO     | [AC] Vytvoøen úèet è. 10006
+2026-01-26 23:39:30 | INFO     | [AC] Vytvoøen úèet 10006 pro 127.0.0.1
+2026-01-26 23:39:33 | INFO     | [BN] Poèet klientù: 7
+2026-01-26 23:39:35 | INFO     | [BA] Celková suma v bance: 500
+2026-01-26 23:39:42 | INFO     | [AD] Vklad: úèet 10001, èástka 1000, nový zùstatek 1500
+2026-01-26 23:39:42 | INFO     | [AD] Vklad 1000 na úèet 10001
+2026-01-26 23:39:46 | INFO     | [AB] Zùstatek úètu 10001: 1500
+2026-01-26 23:39:50 | INFO     | [AW] Výbìr: úèet 10001, èástka 500, nový zùstatek 1000
+2026-01-26 23:39:50 | INFO     | [AW] Výbìr 500 z úètu 10001
+2026-01-26 23:39:53 | INFO     | [AB] Zùstatek úètu 10001: 1000
+2026-01-26 23:39:55 | INFO     | [CLIENT] Odpojeno: 127.0.0.1
+2026-03-16 18:02:58 | INFO     | ============================================================
+2026-03-16 18:02:58 | INFO     | BANKOVNÍ SYSTÉM SPUŠTÌN
+2026-03-16 18:02:58 | INFO     | ============================================================
+2026-03-16 18:02:58 | DEBUG    | [DB] Schéma inicializováno: data/bank.db
+2026-03-16 18:02:58 | INFO     | [SERVER] Naslouchám na 0.0.0.0:65525
